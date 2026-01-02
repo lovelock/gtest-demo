@@ -1,0 +1,4 @@
+# 项目根目录 .clangd 文件
+CompileFlags:
+  # 1. 指定编译命令数据库路径（对应CMake生成的compile_commands.json，优先级最高）
+  CompilationDatabase: ./build
